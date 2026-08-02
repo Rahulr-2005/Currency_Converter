@@ -1,6 +1,5 @@
 # currency_converter
-
-A new Flutter project.
+A Flutter App that converts US Dollars to Indian Rupees.
 
 ## Getting Started
 
